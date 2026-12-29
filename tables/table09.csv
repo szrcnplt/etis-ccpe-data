@@ -1,0 +1,5 @@
+Grid,Nodes,"NMG, 8 orders","Fastest NK, 8 orders",NK time / NMG time,"NMG, eng. stop","Fastest NK, eng. stop",NK time / NMG time
+L5,0.016 M,16.9 s (420),"3.2 s (multicolour SGS, 200)",0.19,5.6 s,2.1 s (multicolour SGS),0.38
+L4,0.12 M,64.2 s (640),"30.8 s (multicolour SGS, 400)",0.48,27.5 s,21.3 s (multicolour SGS),0.77
+L3,0.96 M,547 s (1195),"1111 s (multicolour SGS, 1240)",2.0,271 s,847 s (multicolour SGS),3.1
+L2,7.6 M,"5.03 h on L2 with its set-up (5465), after L3",No stop within 18 100 s (multicolour SGS),,"1.02 h on L2 with its set-up (cycle 1074), after L3",No stop within 18 100 s (multicolour SGS),

@@ -1,0 +1,24 @@
+group,case,setting,device,binary,ranks,sha256,group_identical
+L3_nmg,"TMR M6 L3, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,d49e1473bf60c9cbac9998702a7e0348c8579941a722a240a5c9fd6e27d2acb0,yes
+L3_nmg,"TMR M6 L3, NMG, 8-order stop",Green-Gauss,RTX 2060 12GB,serial,1,d49e1473bf60c9cbac9998702a7e0348c8579941a722a240a5c9fd6e27d2acb0,yes
+L4_nmg,"TMR M6 L4, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,30b5c96cdc68cddfa409acdba067a1686622bc06c8467a8fb02425a0515ff22c,yes
+L4_nmg,"TMR M6 L4, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,30b5c96cdc68cddfa409acdba067a1686622bc06c8467a8fb02425a0515ff22c,yes
+L4_nmg,"TMR M6 L4, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,30b5c96cdc68cddfa409acdba067a1686622bc06c8467a8fb02425a0515ff22c,yes
+L4_nmg,"TMR M6 L4, NMG, 8-order stop",Green-Gauss,RTX 2060 12GB,serial,1,30b5c96cdc68cddfa409acdba067a1686622bc06c8467a8fb02425a0515ff22c,yes
+L5_nmg,"TMR M6 L5, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,84213d8f634d90c129cdb00bf6c19d5857705264063b24c2dfaeeaeb099e7dad,yes
+L5_nmg,"TMR M6 L5, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,84213d8f634d90c129cdb00bf6c19d5857705264063b24c2dfaeeaeb099e7dad,yes
+L5_nmg,"TMR M6 L5, NMG, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,84213d8f634d90c129cdb00bf6c19d5857705264063b24c2dfaeeaeb099e7dad,yes
+L4_nk,"TMR M6 L4, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,b9a892ebaff667fa3bbc736c9dedbad1fdd9287e7391b3b952b840ff65736a13,yes
+L4_nk,"TMR M6 L4, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,b9a892ebaff667fa3bbc736c9dedbad1fdd9287e7391b3b952b840ff65736a13,yes
+L4_nk,"TMR M6 L4, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,b9a892ebaff667fa3bbc736c9dedbad1fdd9287e7391b3b952b840ff65736a13,yes
+L5_nk,"TMR M6 L5, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,88a0160467b50ed801cb9ac8f9a848700852f8ddd62630eae03200d699656fd3,yes
+L5_nk,"TMR M6 L5, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,88a0160467b50ed801cb9ac8f9a848700852f8ddd62630eae03200d699656fd3,yes
+L5_nk,"TMR M6 L5, NK line SGS, 8-order stop",Green-Gauss,H100 SXM 80GB,serial,1,88a0160467b50ed801cb9ac8f9a848700852f8ddd62630eae03200d699656fd3,yes
+L2_ranks_restart,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,serial,1,a6b012529d1786e2ef3621f5fa87d2d68c71ce8777934a3f918a801dc98d3e8f,yes
+L2_ranks_forces,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,serial,1,1df7887fae14dece8d103c157fd0c522e68b20b21b7fbaefc67d61bc3d8eb316,yes
+L2_ranks_restart,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,1,a6b012529d1786e2ef3621f5fa87d2d68c71ce8777934a3f918a801dc98d3e8f,yes
+L2_ranks_forces,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,1,1df7887fae14dece8d103c157fd0c522e68b20b21b7fbaefc67d61bc3d8eb316,yes
+L2_ranks_restart,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,2,a6b012529d1786e2ef3621f5fa87d2d68c71ce8777934a3f918a801dc98d3e8f,yes
+L2_ranks_forces,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,2,1df7887fae14dece8d103c157fd0c522e68b20b21b7fbaefc67d61bc3d8eb316,yes
+L2_ranks_restart,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,4,a6b012529d1786e2ef3621f5fa87d2d68c71ce8777934a3f918a801dc98d3e8f,yes
+L2_ranks_forces,"TMR M6 L2, NMG, cycles 6000 to 6020 from the run of record","WLSQ (the setting before Green-Gauss), M6 family keys",H100 SXM 80GB,MPI,4,1df7887fae14dece8d103c157fd0c522e68b20b21b7fbaefc67d61bc3d8eb316,yes

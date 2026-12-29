@@ -1,0 +1,9 @@
+Item,Choice
+Control volumes,"Median dual of the mesh nodes (tetrahedra, prisms, pyramids, hexahedra, polyhedra)"
+Convective flux,Roe with Harten's entropy fix (band 0.1)
+Second order,"Linear reconstruction from unweighted least-squares gradients, U-MUSCL blend 0.5, no limiter"
+Viscous flux,"Face gradient: the average of the nodal gradients, corrected along the edge"
+Gradients for the viscous terms and the model's sources,Node-based Green-Gauss on both M6 families (Section 6.4 gives the reason)
+Turbulence model,"SA-neg, its convection at first order as in the reference computations"
+No-slip walls,Strong conditions; the wall force from the discrete momentum balance
+Open boundaries,"Weak, through ghost states"

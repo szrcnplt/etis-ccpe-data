@@ -1,0 +1,6 @@
+run,binary_and_ranks,ms_per_cycle,speedup_vs_mpi_1_rank,halo_calls,halo_slowest_ms_per_call,halo_s_total_110_cycles,rank_kernel_s_nsys_20_cycles,"card_check_s_per_cycle (cards 0..3, 1 rank, cycles 11-40)"
+serial,serial binary,3287.495,,,,,,
+np1,MPI 1 rank,3044.015,1.000,0,0,0,,3.0532 / 3.0537 / 3.0648 / 3.0594
+np2,MPI 2 ranks,1576.957,1.930,6710,0.648,4.35,30.64 / 30.07,
+np2b,MPI 2 ranks (second pair),1581.908,1.924,6710,0.656,4.4,,
+np4,MPI 4 ranks,869.667,3.500,6710,0.838,5.62,15.33 / 15.10 / 16.46 / 16.59,

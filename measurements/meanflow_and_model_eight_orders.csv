@@ -1,0 +1,14 @@
+family,level,nodes,method,meanflow_8_orders_at,model_8_orders_at,stop,last_check,last_meanflow_log10,last_model_log10
+NASA M6 (nested family),L5,15705,"NMG (nested, model held)",315,420,420,420,-9.35,-8.04
+NASA M6 (nested family),L4,121841,"NMG (nested, model held)",525,640,640,640,-9.14,-8.03
+NASA M6 (nested family),L3,960225,"NMG (nested, model held)",1030,1195,1195,1195,-8.79,-8.0
+NASA M6 (nested family),L2,7625153,"NMG (nested, model held)",3055,5465,5465,5465,-9.69,-8.0
+NASA M6 (nested family),L3,960225,"one level, cap 50",3575,4905,4910,4910,-9.67,-8.0
+NASA M6 (agglomerated on L4),L4,121841,"agglomerated, cap 50, model held",640,765,765,765,-9.17,-8.01
+NASA M6 (agglomerated on L4),L4,121841,"agglomerated, cap 500, model held",285,290,290,290,-8.29,-8.01
+own M6,coarse,1072772,"one level, cap 1000",1105,1040,1105,1105,-8.05,-8.08
+own M6,coarse,1072772,"agglomerated, cap 500, model held",330,340,340,340,-8.27,-8.08
+own M6,medium,3772031,"one level, cap 1000",1750,1630,1750,1750,-8.04,-8.03
+own M6,medium,3772031,"agglomerated, cap 500, model held",500,530,530,530,-8.44,-8.06
+own M6,fine,12533075,"one level, cap 1000",2665,2500,2700,2700,-8.08,-8.02
+own M6,fine,12533075,"agglomerated, cap 500, model held",950,1225,1225,1225,-8.95,-8.01

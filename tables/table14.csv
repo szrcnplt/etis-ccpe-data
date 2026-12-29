@@ -1,0 +1,9 @@
+Level,Setting,Eight-order stop,Ratio to one level,Engineering stop,Ratio to one level
+"Medium, 3.77 M","one level, CFL 1000","1750 cycles, 1443 s",1,"1090 cycles, 936 s",1
+,"agglomerated, cap 500","530 cycles, 1083 s",1.33,"302 cycles, 674 s",1.39
+,"agglomerated, cap 700","405 cycles, 854 s",1.69,"243 cycles, 574 s",1.63
+,cap 700 with the additional smoothing step,"295 cycles, 906 s",1.59,"177 cycles, 601 s",1.56
+"Fine, 12.5 M","one level, CFL 1000","2700 cycles, 7283 s",1,"1667 cycles, 4609 s",1
+,"agglomerated, cap 500","1225 cycles, 7614 s",0.96,"502 cycles, 3392 s",1.36
+,"agglomerated, cap 700","920 cycles, 5915 s",1.23,"398 cycles, 2786 s",1.65
+,cap 700 with the additional smoothing step,"630 cycles, 5835 s",1.25,"281 cycles, 2850 s",1.62

@@ -1,0 +1,9 @@
+level,view,agglomerates_total,agglomerates_on_the_views_marker,fine_nodes_min,fine_nodes_median,fine_nodes_max,colours
+1,upper,157622,2073,1,8.0,44,6
+1,plane,157622,2199,1,8.0,44,5
+2,upper,23361,632,1,52.0,719,5
+2,plane,23361,591,1,52.0,719,5
+3,upper,3462,218,1,367.0,719,5
+3,plane,3462,176,1,367.0,719,5
+4,upper,575,85,1,2519.0,4160,4
+4,plane,575,55,1,2519.0,4160,5

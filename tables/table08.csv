@@ -1,0 +1,4 @@
+Case,Nodes,Purpose
+Flat plate and bump (NASA's turbulence modelling resource),up to 0.03 M,Two-dimensional check of the multigrid gain
+"ONERA M6, NASA's nested family, L5 to L2",0.016 M to 7.6 M,The main comparison
+"ONERA M6, our own mixed-element family","1.07 M, 3.77 M and 12.5 M","Agglomerated levels, a second mesh type, the experiment"

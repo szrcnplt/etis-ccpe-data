@@ -1,0 +1,77 @@
+restart:
+  enabled: false
+run_mode: solve
+debug:
+  device_memory: true
+mesh:
+  file: tmr_m6_phr_L3.su2
+  format: su2
+  units: meter
+  wall_distance: exact
+physics:
+  gas_model: ideal_gas
+  gamma: 1.4
+  gas_constant: 287.058
+  viscosity_model: sutherland
+  mu_ref: 1.716e-5
+  mu_T_ref: 273.15
+  sutherland_constant: 110.4
+  prandtl_lam: 0.72
+freestream:
+  mach: 0.84
+  alpha_deg: 3.06
+  beta_deg: 0.0
+  temperature: 300.0
+  reynolds: 14.6e6
+  reynolds_length: 1.0
+initialization:
+  mode: freestream
+reference:
+  length: 0.801672958512342
+  area: 1.15315084119231
+numerics:
+  convective_flux: roe
+  limiter: none
+  gradient_method: green_gauss
+  reconstruction_gradient: wlsq_p0
+  muscl_kappa: 0.5
+  precision: fp64
+  residual_gather: true
+viscous:    {enabled: true, open_boundary_flux: free}
+wall_model: {enabled: false}
+boundaries:
+  - {marker: WING3D, type: wall, wall_mode: resolved, wall_thermal: adiabatic, no_slip: strong}
+  - {marker: SYMMETRY, type: symmetry}
+  - {marker: FARFIELD, type: farfield, mode: characteristic}
+time:
+  method: multistage
+  local_dt: true
+  residual_drop: 8
+  check_every: 5
+  n_steps: 1500
+monitors:
+  convergence:
+    enabled: true
+    every: 10
+    file: convergence.csv
+    columns: [iteration, rho_rms, rhou_rms, rhov_rms, rhow_rms, rhoE_rms, nu_hat_rms, cl, cd]
+  forces:
+    enabled: true
+    every: 1
+    file: forces.csv
+    patches: [WING3D]
+    reference_area: 1.15315084119231
+    reference_length: 0.801672958512342
+    moment_center: [0.0, 0.0, 0.0]
+turbulence: {model: sa_neg, convection_order: 1, freestream_nu_ratio: 3}
+output:
+  directory: out/
+  report_file: report.out
+  restart:
+    enabled: true
+    format: binary
+    write_every_iterations: 100000
+    prefix: restart
+implicit: {j1_turbulence_rows: frozen, preconditioner: line_sgs, line_kernel: warp}
+multistage: {coefficients: vl5_o2, operator: full, full_solver: sweeps, sweeps: 4, omega: 1.0, product: tangent, storage: lean, implicit_weight: 0.7, cfl: 50.0, cfl_start: 1.0, cfl_growth: 1.1}
+multigrid: {enabled: true, levels: [{file: tmr_m6_phr_L4.su2}, {file: tmr_m6_phr_L5.su2}, {file: tmr_m6_phr_L6.su2}, {file: tmr_m6_phr_L7.su2}], cycle: v, pre: 1, post: 1, coarsest: 2, coarse_model: hold}

@@ -1,0 +1,4 @@
+Ranks,Time per cycle,Speed-up,Efficiency,Force and restart files of a 20-cycle run against the serial build's
+1,3044 ms,1.00,1.00,Identical byte for byte
+2,1577 ms,1.93,0.97,Identical byte for byte
+4,870 ms,3.50,0.88,Identical byte for byte

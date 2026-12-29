@@ -1,0 +1,15 @@
+grid,code,stop_8,time_stop_8_s,eng_set,eng_iter,time_eng_s,final_cl,final_cd
+L4,"SU2 v8.6.0 (20 cores, one socket)",REL_RMS_DENSITY -8 at iteration 2854,202.3,"CL, CD",2175,154.2,0.2634295897,0.01764296764
+L3,"SU2 v8.6.0 (20 cores, one socket)",REL_RMS_DENSITY -8 at iteration 6560,3180.7,"CL, CD",3807,1887.7,0.2671152095,0.01675586348
+L4,"ETIS multigrid (one H100, Green-Gauss)",8 orders at step 640,64.4,"CL, CD",268,26.9,0.26117938504969,0.018905755317713876
+L4,"ETIS multigrid (one H100, Green-Gauss)",8 orders at step 640,64.4,"CL, CD, CDp, CDv",274,27.5,0.26117938504969,0.018905755317713876
+L4,"ETIS implicit MC SGS (one H100, Green-Gauss)",8 orders at step 400,30.8,"CL, CD",333,21.3,0.26117938485420755,0.018905755307953645
+L4,"ETIS implicit MC SGS (one H100, Green-Gauss)",8 orders at step 400,30.8,"CL, CD, CDp, CDv",333,21.3,0.26117938485420755,0.018905755307953645
+L4,"ETIS implicit line SGS warp (one H100, Green-Gauss)",8 orders at step 265,110.4,"CL, CD",223,65.1,0.26117938369703697,0.018905755242647277
+L4,"ETIS implicit line SGS warp (one H100, Green-Gauss)",8 orders at step 265,110.4,"CL, CD, CDp, CDv",224,65.3,0.26117938369703697,0.018905755242647277
+L3,"ETIS multigrid (one H100, Green-Gauss)",8 orders at step 1195,547.2,"CL, CD",553,252.5,0.2667234839048341,0.017301993160448094
+L3,"ETIS multigrid (one H100, Green-Gauss)",8 orders at step 1195,547.2,"CL, CD, CDp, CDv",594,271.3,0.2667234839048341,0.017301993160448094
+L3,"ETIS implicit MC SGS (one H100, Green-Gauss)",8 orders at step 1240,1111.2,"CL, CD",1144,846.7,0.2667234802509078,0.017301992952506885
+L3,"ETIS implicit MC SGS (one H100, Green-Gauss)",8 orders at step 1240,1111.2,"CL, CD, CDp, CDv",1144,846.7,0.2667234802509078,0.017301992952506885
+L3,"ETIS implicit line SGS warp (one H100, Green-Gauss)",8 orders at step 765,1420.0,"CL, CD",691,856.3,0.2667234805838986,0.01730199296838585
+L3,"ETIS implicit line SGS warp (one H100, Green-Gauss)",8 orders at step 765,1420.0,"CL, CD, CDp, CDv",691,856.3,0.2667234805838986,0.01730199296838585

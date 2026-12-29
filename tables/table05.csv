@@ -1,0 +1,5 @@
+Grid,Nodes,"NK step, line SGS","NK step, multicolour SGS",NMG cycle
+L5,0.016 M,0.071 s (200 steps),0.016 s (200),0.040 s (420 cycles)
+L4,0.12 M,0.42 s (265),0.077 s (400),0.100 s (640)
+L3,0.96 M,1.86 s (765),0.90 s (1240),0.46 s (1195)
+L2,7.6 M,no comparable run (Section 6.3),not run,3.28 s (5465)

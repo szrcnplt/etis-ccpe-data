@@ -1,0 +1,4 @@
+Case,Predicted,Measured
+"M6 L4, four levels, V(1,1), CFL 50, Green-Gauss setting","0.972 to 0.979 (80 vectors, three start vectors; 0.9779 at 160 vectors)",0.9785
+"M6 L4, same cycle, earlier gradient setting","0.9793 (80 vectors, one start vector)",0.9787
+"M6 L4 over L5, two levels (an earlier setting)","about 0.90 (40 vectors, not converged: residual bounds 0.15)",0.913

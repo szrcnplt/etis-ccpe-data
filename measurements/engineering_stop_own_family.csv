@@ -1,0 +1,13 @@
+level,method,card,engineering_stop_cycle,stop_cycle,fraction,s_per_cycle,setup_s,time_to_engineering_stop_s,time_to_stop_s,CL_alone,CD_alone,CDp_alone,CDv_alone,history_process_wall_s,history_loop_s,clean_process_wall_s
+coarse,one level,RTX 2060,682,1105,0.617,3.5066,372.5,2764.0,4247.3,604,662,682,470,2654.4,2410.0,2644.1
+coarse,agglomerated,RTX 2060,202,340,0.594,8.917,140.1,1941.3,3171.9,192,195,202,165,1899.7,1795.1,1884.8
+medium,one level,H100,1090,1750,0.623,0.8103,24.9,908.2,1443.0,982,1041,1090,805,939.3,875.5,935.7
+medium,agglomerated,H100,302,530,0.57,1.8054,125.9,671.2,1082.8,287,290,302,249,687.6,554.9,674.2
+fine,one level,H100,1667,2700,0.617,2.6973,0.0,4496.5,7282.8,1511,1627,1667,1263,4660.0,4455.4,4608.9
+fine,"agglomerated (two parts on two cards, restarted at 1103; the earlier record)",H100,502,1225,0.41,5.8743,400.3,3349.2,7597.2,499,485,502,414,,,
+fine,"agglomerated (one piece, the row of record)",H100,502,1225,0.41,5.8713,421.4,3368.8,7613.7,499,485,502,414,3436.0,2941.6,3392.1
+medium,agglomerated cap 500 + additional smoothing step,H100,217,375,0.579,2.632,146.8,717.9,1133.8,209,209,217,181,715.3,574.2,704.4
+medium,agglomerated cap 700,H100,243,405,0.6,1.8002,125.3,562.8,854.4,229,233,243,206,591.7,450.3,574.2
+medium,agglomerated cap 700 + additional smoothing step,H100,177,295,0.6,2.6342,129.2,595.5,906.3,168,176,177,152,613.7,472.2,601.1
+fine,agglomerated cap 700,H100,398,920,0.433,5.8937,492.4,2838.1,5914.6,383,384,398,323,2795.3,2339.1,2786.1
+fine,agglomerated cap 700 + additional smoothing step,H100,281,630,0.446,8.5103,473.9,2865.3,5835.4,277,271,281,238,2910.6,2405.4,2850.0

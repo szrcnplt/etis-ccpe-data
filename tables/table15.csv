@@ -1,0 +1,17 @@
+Family and level,Method,Mean flow at eight orders,Stop,Stop / mean flow
+NASA L5,"NMG, nested levels",315,420,1.33
+NASA L4,"NMG, nested levels",525,640,1.22
+NASA L3,"NMG, nested levels",1030,1195,1.16
+NASA L2,"NMG, nested levels",3055,5465,1.79
+NASA L3,"one level, CFL 50",3575,4910,1.37
+NASA L4,"agglomerated levels, CFL 50",640,765,1.20
+NASA L4,"agglomerated levels, CFL 500",285,290,1.02
+"Own, coarse","one level, CFL 1000",1105,1105,1.00
+"Own, coarse","agglomerated levels, CFL 500",330,340,1.03
+"Own, medium","one level, CFL 1000",1750,1750,1.00
+"Own, medium","one level, CFL 3000",1750,1750,1.00
+"Own, medium","agglomerated levels, CFL 500",500,530,1.06
+"Own, fine","one level, CFL 1000",2665,2700,1.01
+"Own, fine","agglomerated levels, CFL 500",950,1225,1.29
+"Own, fine","agglomerated levels, CFL 700",725,920,1.27
+"Own, fine","agglomerated levels, CFL 700, additional smoothing step",500,630,1.26

@@ -1,0 +1,4 @@
+Method,"Requested by the solver, per node",In use on the card
+"NK, line SGS, FGMRES(30)",8192 B,10.96 GiB
+"NK, multicolour SGS, FGMRES(30)",7704 B,8.62 GiB
+"NMG, matrix-free form",3601 B,5.49 GiB

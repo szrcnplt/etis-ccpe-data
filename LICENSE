@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Sezer Canpolat, Onur Küçükoğlu, Nilay Sezer-Uzol
+
+The data in this repository are licensed under the Creative Commons Attribution 4.0 International License.
+You may share and adapt them for any purpose, provided that you give appropriate credit, link to the license and
+indicate if changes were made.
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered by this license, as they come from other sources: the experimental pressure coefficients in
+figures/fig17_cp_at_taps.csv (Schmitt and Charpin, AGARD AR-138, 1979) and the FUN3D-FV and CFL3D values in
+tables/table11.csv (NASA's Turbulence Modeling Resource).

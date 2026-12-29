@@ -1,0 +1,17 @@
+,Coarse,Medium,Fine
+Nodes,1 072 772,3 772 031,12 533 075
+Cells,2 400 105,8 211 798,26 307 033
+Prisms,1 609 500,5 671 547,19 450 900
+Hexahedra,137 744,563 744,1 888 896
+Pyramids,6 784,15 985,35 842
+Tetrahedra,641 737,1 952 028,4 913 312
+Polyhedra,4 340,8 494,18 083
+Wall faces,32 588,76 736,174 616
+Surface spacing,22.5 mm,15.0 mm,10.0 mm
+First-layer height,1.5e-6 m,1.0e-6 m,6.67e-7 m
+Layers per column (of constant height at the wall),51 (2),77 (3),116 (5)
+Largest growth ratio,1.2,1.129,1.084
+Cells across the blunt base / rows on the tip cap,4 / 6,8 / 9,12 / 14
+"Far field, in mean aerodynamic chords",58 to 70,64.5,53 to 63
+Build time on three CPU cores,625 s,965 s,2015 s
+Peak memory of the build,11.6 GiB,11.6 GiB,27.7 GiB

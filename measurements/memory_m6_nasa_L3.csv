@@ -1,0 +1,19 @@
+method,card_of_the_log,part,requested_MiB,requested_bytes_per_finest_node,used_MiB_on_that_card
+NMG,RTX 2060,"topology, geometry, gradient coefficients",0.00,0,442
+NMG,RTX 2060,boundary data and the state,257.26,281,446
+NMG,RTX 2060,"primitives, gradients, residual, limiter",439.57,480,504
+NMG,RTX 2060,local time step,70.39,77,74
+NMG,RTX 2060,multistage increment and counters,43.96,48,44
+NMG,RTX 2060,"J1, lines, preconditioner, tangent work",973.38,1063,996
+NMG,RTX 2060,coarse levels (all parts),318.67,348,464
+NMG,RTX 2060,allocated in the first step or cycle,1194.76,1305,2122
+NMG,RTX 2060,total (the phases),3297.99,3601,5092
+NMG,RTX 2060,total (the end of the time loop line),3298.00,3601,6175
+NK line SGS,H100,"topology, geometry, gradient coefficients",0.00,0,442
+NK line SGS,H100,boundary data and the state,257.26,281,446
+NK line SGS,H100,"primitives, gradients, residual, limiter",439.57,480,504
+NK line SGS,H100,local time step,313.18,342,326
+NK line SGS,H100,"J1, lines, preconditioner, tangent work",5117.46,5588,5142
+NK line SGS,H100,allocated in the first step or cycle,1373.85,1500,3834
+NK line SGS,H100,total (the phases),7501.32,8192,10694
+NK line SGS,H100,total (the end of the time loop line),7501.30,8192,11221

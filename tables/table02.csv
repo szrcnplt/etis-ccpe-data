@@ -1,0 +1,7 @@
+Case,Setting,Runs compared,Files,Identical
+"L3, NMG, stop state (1195 cycles)",final,"RTX 2060 and H100, two commits of the code",restart,yes
+"L4, NMG, stop state (640 cycles)",final,RTX 2060 and three repeats on an H100,restart,yes
+"L5, NMG, stop state (420 cycles)",final,three repeats on an H100,restart,yes
+"L4 and L5, NK with line SGS, stop states (265 and 200 steps)",final,three repeats on an H100 each,restart,yes
+"L2, NMG, 20 cycles from a common state",final,"serial binary, and MPI binary on 1, 2 and 4 ranks with one H100 each","restart, force file",yes
+"L2, NMG, restarted runs",earlier,three H100 instances,force rows in common (320 and 1320),yes
